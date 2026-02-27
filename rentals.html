@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العقارات المؤجرة - عقارات مصر</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>عقارات مصر</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="properties.html">العقارات</a></li>
+                    <li><a href="rentals.html">العقارات المؤجرة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Rentals Hero -->
+    <section class="properties-hero">
+        <div class="container">
+            <h1>العقارات المؤجرة</h1>
+            <p>اكتشف مجموعة واسعة من العقارات المؤجرة في أفضل المناطق المصرية</p>
+        </div>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="search-filter">
+        <div class="container">
+            <div class="search-form">
+                <div class="search-inputs">
+                    <select id="property-type">
+                        <option value="">نوع العقار</option>
+                        <option value="شقة">شقة</option>
+                        <option value="فيلا">فيلا</option>
+                        <option value="أرض">أرض</option>
+                        <option value="مكتب">مكتب</option>
+                        <option value="محل">محل</option>
+                    </select>
+                    <select id="location">
+                        <option value="">الموقع</option>
+                        <option value="القاهرة">القاهرة</option>
+                        <option value="الإسكندرية">الإسكندرية</option>
+                        <option value="الجيزة">الجيزة</option>
+                        <option value="أسيوط">أسيوط</option>
+                    </select>
+                    <input type="number" id="min-price" placeholder="السعر الأدنى">
+                    <input type="number" id="max-price" placeholder="السعر الأعلى">
+                    <button class="btn-primary search-btn">بحث</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Grid -->
+    <section class="properties-section">
+        <div class="container">
+            <div class="properties-grid" id="properties-container">
+                <!-- Properties will be loaded here -->
+            </div>
+            <div class="load-more">
+                <button class="btn-primary" id="load-more-btn">تحميل المزيد</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Modal -->
+    <div id="property-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-details">
+                <!-- Property details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عقارات مصر</h3>
+                    <p>شركة عقارات رائدة في السوق المصري، نقدم خدمات متكاملة في مجال العقارات.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-phone"></i> +20 123 456 7890</p>
+                    <p><i class="fas fa-envelope"></i> info@realestateegypt.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> القاهرة، مصر</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 عقارات مصر. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/rentals.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
